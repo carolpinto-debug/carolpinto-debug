@@ -14,9 +14,6 @@
 
 <br/>
 
-### Carol Sweedle Pinto
-
-Computer Science Engineering (Data Science) Student | Software | AI | Data
 
 I build software projects that explore how technology can solve practical problems - from data-driven applications and backend systems to intelligent tools and simulations.
 
